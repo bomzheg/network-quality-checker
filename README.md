@@ -23,7 +23,7 @@ Data is stored locally in the app's private storage.
 
 ## Download
 
-Every push builds the APKs in GitHub Actions (`.github/workflows/android.yml`):
+Every pull request and every push to `main` builds the APKs in GitHub Actions (`.github/workflows/android.yml`):
 open the workflow run → **Artifacts** → `net-checker-apk`.
 Pushing a tag `v*` (e.g. `v1.0.0`) also publishes a GitHub Release with the APKs attached.
 
